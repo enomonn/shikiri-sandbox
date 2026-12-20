@@ -15,6 +15,6 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: enomonn/shikiri@1c26ecfb3d298902d00862bd92c2c1b4c8424c8c
+      - uses: enomonn/shikiri@7af61e920524246571006eb43fed3aa52c6bb4e2
         with:
           command: judge
