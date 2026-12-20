@@ -1,0 +1,12 @@
+name: debug perm
+on:
+  push:
+    branches: [debug]
+permissions:
+  contents: write
+  pull-requests: read
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok

@@ -1,7 +1,10 @@
-name: debug echo
+name: debug conc
 on:
   push:
     branches: [debug]
+concurrency:
+  group: shikiri-ledger
+  cancel-in-progress: false
 jobs:
   t:
     runs-on: ubuntu-latest
