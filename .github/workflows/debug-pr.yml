@@ -1,0 +1,9 @@
+name: debug pr
+on:
+  pull_request:
+    types: [opened]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
