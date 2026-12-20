@@ -1,4 +1,4 @@
 {
-  "reviewers": ["enomonn", "silent-reviewer"],
-  "window_days": 0.003
+  "reviewers": ["enomonn", "silent-reviewer", "late-reviewer"],
+  "window_days": 0.5
 }
