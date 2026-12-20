@@ -1,0 +1,9 @@
+name: debug checkout
+on:
+  push:
+    branches: [debug]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4

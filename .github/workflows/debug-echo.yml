@@ -1,0 +1,9 @@
+name: debug echo
+on:
+  push:
+    branches: [debug]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok
