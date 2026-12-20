@@ -1,0 +1,20 @@
+name: shikiri judge
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: read
+  issues: read
+concurrency:
+  group: shikiri-ledger
+  cancel-in-progress: false
+jobs:
+  judge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: enomonn/shikiri@1c26ecfb3d298902d00862bd92c2c1b4c8424c8c
+        with:
+          command: judge
